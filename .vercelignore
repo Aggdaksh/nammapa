@@ -1,0 +1,4 @@
+# Ignore Python and backend directories to speed up Vercel builds and prevent Python builder invocation
+api/
+pyproject.toml
+uv.lock
